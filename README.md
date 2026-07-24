@@ -21,9 +21,9 @@ You can follow these execution steps in the terminal logs:
 
 ```text
 [INFO] Step 1: LPS22HH sensor init completed
-[INFO] Step 1: Enabling TEMP and PRESS feature completed
-[INFO] Step 2: TEMP: 31 degC
-[INFO] Step 2: PRESS: 1081 hPa
+[INFO] Step 1: Enabling TEMP and PRESS features completed
+[INFO] Step 2: TEMP 31 degC
+[INFO] Step 2: PRESS 1081 hPa
 ```
 
 
@@ -79,7 +79,7 @@ No specific debug tips.
 
 ## __6. See Also__
 
-More information about LPS22HH part driver can be found in the [LPS22HH Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lps22hh/1.0.0/en/index.html)
+More information about LPS22HH part driver can be found in the [LPS22HH Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lps22hh/1.1.0/en/index.html)
 
 More information about the STM32 ecosystem can be found in the [STM32 MCU Developer Zone](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html).
 

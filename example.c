@@ -73,7 +73,7 @@ app_status_t app_process(void)
     PRINTF("[ERROR] Step 2: Reading temperature error\r\n");
     goto _app_process_exit;
   }
-  PRINTF("[INFO] Step 2: TEMP: %" PRIi32 " degC\n", (int32_t)gTempData);
+  PRINTF("[INFO] Step 2: TEMP %" PRIi32 " degC\n", (int32_t)gTempData);
 
   /* LPS22HH device 0: get the pressure value and print it */
   if (lps22hh_drv_get_pressure(pLps22hh0, &gPressData) != 0)
@@ -81,7 +81,7 @@ app_status_t app_process(void)
     PRINTF("[ERROR] Step 2: Reading pressure error\n");
     goto _app_process_exit;
   }
-  PRINTF("[INFO] Step 2: PRESS: %" PRIi32 " hPa\n", (int32_t)gPressData);
+  PRINTF("[INFO] Step 2: PRESS %" PRIi32 " hPa\n", (int32_t)gPressData);
 
   return_status = EXEC_STATUS_OK;
 
